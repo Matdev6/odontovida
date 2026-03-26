@@ -16,7 +16,7 @@ const CtaSection = () => {
                     <h2 className="text-3xl lg:text-4xl font-bold text-white leading-tight mb-4">
                         Que tal dar o primeiro passo
                         <br className="hidden sm:block" />
-                        para um sorriso mais saudável?
+                         para um sorriso mais saudável?
                     </h2>
                     <p className="font-body text-[15px] text-neutral-200/75 mb-8 max-w-md mx-auto leading-relaxed">
                         Agende uma avaliação sem compromisso. Vamos conversar sobre suas

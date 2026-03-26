@@ -49,13 +49,13 @@ export default function Contact() {
                                     </div>
                                     <div>
                                         {item.href ? (
-                                            <a href={item.href} target="_blank" rel="noopener noreferrer" className="font-body text-sm font-medium text-foreground hover:text-primary transition-colors">
+                                            <a href={item.href} target="_blank" rel="noopener noreferrer" className="font-body text-sm font-medium text-neutral-800 hover:text-primary transition-colors">
                                                 {item.label}
                                             </a>
                                         ) : (
-                                            <p className="font-body text-sm font-medium text-foreground">{item.label}</p>
+                                            <p className="font-body text-sm font-medium text-neutral-800">{item.label}</p>
                                         )}
-                                        <p className="font-body text-xs text-muted-foreground mt-0.5">{item.sub}</p>
+                                        <p className="font-body text-xs text-neutral-600 mt-0.5">{item.sub}</p>
                                     </div>
                                 </div>
                             ))}

@@ -40,7 +40,7 @@ const TestimonialsSection = () => {
                     <p className="text-xs font-body font-semibold text-primary tracking-widest uppercase mb-3">
                         Depoimentos
                     </p>
-                    <h2 className="text-3xl lg:text-4xl font-heading font-bold text-foreground leading-tight">
+                    <h2 className="text-3xl lg:text-4xl font-heading font-bold text-neutral-900 leading-tight">
                         Quem já veio, recomenda
                     </h2>
                 </motion.div>
@@ -70,7 +70,7 @@ const TestimonialsSection = () => {
                                     <span className="font-heading font-bold text-xs text-primary">{t.initials}</span>
                                 </div>
                                 <div>
-                                    <p className="font-body font-semibold text-[13px] text-foreground">{t.name}</p>
+                                    <p className="font-body font-semibold text-[13px] text-neutral-900">{t.name}</p>
                                     <p className="font-body text-[11px] text-neutral-700">{t.treatment}</p>
                                 </div>
                             </div>

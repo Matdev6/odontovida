@@ -86,13 +86,13 @@ export default function Contact() {
                         className="bg-white rounded-xl border shadow-lg border-neutral-200 p-7 space-y-4 h-fit"
                     >
                         <div>
-                            <h3 className="font-heading font-bold text-lg text-foreground mb-1">Agende sua consulta</h3>
+                            <h3 className="font-heading font-bold text-lg text-neutral-900 mb-1">Agende sua consulta</h3>
                             <p className="font-body text-xs text-muted-foreground">Preencha os dados e entraremos em contato.</p>
                         </div>
 
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                             <div>
-                                <label className="font-body text-xs font-medium text-foreground mb-1.5 block">Nome</label>
+                                <label className="font-body text-xs font-medium text-neutral-700 mb-1.5 block">Nome</label>
                                 <input
                                     type="text"
                                     placeholder="Seu nome completo"
@@ -100,7 +100,7 @@ export default function Contact() {
                                 />
                             </div>
                             <div>
-                                <label className="font-body text-xs font-medium text-foreground mb-1.5 block">Telefone</label>
+                                <label className="font-body text-xs font-medium text-neutral-700 mb-1.5 block">Telefone</label>
                                 <input
                                     type="tel"
                                     placeholder="(11) 99999-0000"
@@ -110,7 +110,7 @@ export default function Contact() {
                         </div>
 
                         <div>
-                            <label className="font-body text-xs font-medium text-foreground mb-1.5 block">E-mail</label>
+                            <label className="font-body text-xs font-medium text-neutral-700 mb-1.5 block">E-mail</label>
                             <input
                                 type="email"
                                 placeholder="seu@email.com"
@@ -119,7 +119,7 @@ export default function Contact() {
                         </div>
 
                         <div>
-                            <label className="font-body text-xs font-medium text-foreground mb-1.5 block">Serviço de interesse</label>
+                            <label className="font-body text-xs font-medium text-neutral-700 mb-1.5 block">Serviço de interesse</label>
                             <select className="w-full px-3.5 py-2.5 rounded-lg border border-neutral-300 bg-neutral-100 font-body text-sm text-foreground focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary/40 transition-all">
                                 <option value="">Selecione</option>
                                 <option value="limpeza">Limpeza e Prevenção</option>
@@ -133,7 +133,7 @@ export default function Contact() {
                         </div>
 
                         <div>
-                            <label className="font-body text-xs font-medium text-foreground mb-1.5 block">Mensagem (opcional)</label>
+                            <label className="font-body text-xs font-medium text-neutral-700 mb-1.5 block">Mensagem (opcional)</label>
                             <textarea
                                 placeholder="Conte um pouco sobre o que você precisa..."
                                 rows={3}

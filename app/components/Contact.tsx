@@ -96,7 +96,7 @@ export default function Contact() {
                                 <input
                                     type="text"
                                     placeholder="Seu nome completo"
-                                    className="w-full px-3.5 py-2.5 rounded-lg border border-neutral-300 bg-neutral-100 font-body text-sm text-foreground placeholder:text-muted-foreground/60 focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary/40 transition-all"
+                                    className="w-full px-3.5 py-2.5 rounded-lg border border-neutral-300 bg-neutral-100 font-body text-sm text-foreground placeholder:text-neutral-600 focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary/40 transition-all"
                                 />
                             </div>
                             <div>
@@ -104,7 +104,7 @@ export default function Contact() {
                                 <input
                                     type="tel"
                                     placeholder="(11) 99999-0000"
-                                    className="w-full px-3.5 py-2.5 rounded-lg border border-neutral-300 bg-neutral-100 font-body text-sm text-foreground placeholder:text-muted-foreground/60 focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary/40 transition-all"
+                                    className="w-full px-3.5 py-2.5 rounded-lg border border-neutral-300 bg-neutral-100 font-body text-sm text-foreground placeholder:text-neutral-600 focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary/40 transition-all"
                                 />
                             </div>
                         </div>
@@ -114,7 +114,7 @@ export default function Contact() {
                             <input
                                 type="email"
                                 placeholder="seu@email.com"
-                                className="w-full px-3.5 py-2.5 rounded-lg border border-neutral-300 bg-neutral-100 font-body text-sm text-foreground placeholder:text-muted-foreground/60 focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary/40 transition-all"
+                                className="w-full px-3.5 py-2.5 rounded-lg border border-neutral-300 bg-neutral-100 font-body text-sm text-foreground placeholder:text-neutral-600 focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary/40 transition-all"
                             />
                         </div>
 
@@ -137,7 +137,7 @@ export default function Contact() {
                             <textarea
                                 placeholder="Conte um pouco sobre o que você precisa..."
                                 rows={3}
-                                className="w-full px-3.5 py-2.5 rounded-lg border border-neutral-300 bg-neutral-100 font-body text-sm text-foreground placeholder:text-muted-foreground/60 focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary/40 transition-all resize-none"
+                                className="w-full px-3.5 py-2.5 rounded-lg border border-neutral-300 bg-neutral-100 font-body text-sm text-foreground placeholder:text-neutral-600 focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary/40 transition-all resize-none"
                             />
                         </div>
 

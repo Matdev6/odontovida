@@ -2,6 +2,7 @@
 
 import { Menu, X } from "lucide-react"
 import { useEffect, useState } from "react"
+import { AnimatePresence, motion } from "framer-motion"
 
 type NavLinkType = {
     label: string,
@@ -81,32 +82,38 @@ export default function Header() {
 
                 </button>
             </nav>
+            <AnimatePresence>
+                {open &&
+                    <div onClick={() => setOpen(false)} className="h-screen w-full absolute top-0 left-0 bg-black/30 flex flex-row-reverse">
+                        <motion.nav 
+                            className="w-full h-max bg-white p-6 flex flex-col gap-4 mt-20"
+                            initial={{ y: -150, opacity: 0 }}
+                            exit={{ y: -150, opacity: 0 }}  
+                            whileInView={{ y: 0, opacity: 1 }}  
+                        >
+                            <ul>
+                                {navLinks.map((item) => (
+                                    <li className="p-2" key={item.sectionId}>
+                                        <a
+                                            className="cursor-pointer hover:opacity-70 transition text-sm text-neutral-900"
+                                            onClick={() => scrollToSection(item.sectionId)}
+                                        >
+                                            {item.label}
+                                        </a>
+                                    </li>
+                                ))}
+                            </ul>
 
-            {open &&
-                <div onClick={() => setOpen(false)} className="h-screen w-full absolute top-0 left-0 bg-black/30 flex flex-row-reverse">
-                    <nav className="w-full h-max bg-white p-6 flex flex-col gap-4 mt-20">
-                        <ul>
-                            {navLinks.map((item) => (
-                                <li className="p-2" key={item.sectionId}>
-                                    <a
-                                        className="cursor-pointer hover:opacity-70 transition text-sm"
-                                        onClick={() => scrollToSection(item.sectionId)}
-                                    >
-                                        {item.label}
-                                    </a>
-                                </li>
-                            ))}
-                        </ul>
 
+                            <button className="px-6 py-2.5 bg-primary/90 backdrop-blur-sm rounded-xl text-sm text-white font-medium hover:opacity-90 transition">
+                                Agendar consulta
+                            </button>
 
-                        <button className="px-6 py-2.5 bg-primary/90 backdrop-blur-sm rounded-xl text-sm text-white font-medium hover:opacity-90 transition">
-                            Agendar consulta
-                        </button>
+                        </motion.nav>
+                    </div>
 
-                    </nav>
-                </div>
-            }
-
+                }
+            </AnimatePresence>
         </header>
     )
 }

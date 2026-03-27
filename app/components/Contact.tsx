@@ -19,7 +19,7 @@ export default function Contact() {
     ]
 
     return (
-        <section id="contato" className="py-24 px-4 bg-white flex items-center justify-center">
+        <section id="05" className="py-24 px-4 bg-white flex items-center justify-center">
             <div className="container">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
                     <motion.div
